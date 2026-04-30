@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tehalka"
+version = "0.1.0"
+description = "Tehalka - AI coding agent in your terminal. A revolutionary developer companion powered by gpt-oss:20b."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Tehalka Team" }]
+license = { text = "MIT" }
+dependencies = [
+    "requests>=2.31.0",
+    "rich>=13.7.0",
+    "prompt_toolkit>=3.0.43",
+    "pygments>=2.17.0",
+]
+
+[project.scripts]
+tehalka = "tehalka.cli:main"
+thk = "tehalka.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tehalka*"]
